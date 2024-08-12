@@ -36,6 +36,7 @@ De onderwerpen die al eens in een CoderDojo zijn behandeld kun je uiteraard vind
 **Pure Data** | [http://puredata.info/](http://puredata.info/) | en | Een visuele programmeertaal voor multi-media, d.w.z. beeld, geluid, 2D- en 3D-graphics en meer.
 **Pygame** | [https://www.pygame.org/news](https://www.pygame.org/news) | en | Een verzameling Python modules om op een eenvoudige manier video games te maken.
 **Pygame Zero** | [https://pygame-zero.readthedocs.io/](https://pygame-zero.readthedocs.io/) | en | Een verzameling Python modules om nog eenvoudiger video games te maken.
+**RoboCup Junior** | [https:/www.robocupjunior.nl](https:/www.robocupjunior.nl) | nl | De robotica- en programmeerwedstrijd van Nederland, gericht op het stimuleren en ontwikkelen van PO en VO leerlingen.
 **RoboMind** | [https://www.robomind.net/nl](https://www.robomind.net/nl) | nl | Programmeer een virtuele robot zodat die door de door jou ontwerpen wereld kan rijden.
 **Snap!** | [https://snap.berkeley.edu/](https://snap.berkeley.edu/) | nl | Een blok-gebaseerde programmeertaal die heel erg op Scratch lijkt.
 **Stencyl** | [https://stencyl.com/](https://stencyl.com/) | en + nl | Maak professionele platform games met een blok-gebaseerde programmeertaal.
